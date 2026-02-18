@@ -8,7 +8,6 @@ export default function Home() {
   return (
     <main>
       <Header />
-      {/* Spacer to push content below fixed header */}
       <div style={{ height: "132px" }} />
       <HeroSection />
       <MissionSection />
