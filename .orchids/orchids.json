@@ -1,7 +1,6 @@
 {
   "projectId": "3fb504f2-ee4d-4d1f-ae14-1267095a93ca",
   "createdAt": 1771393309661,
-  "version": "1.0",
-  "startupCommands": [],
-  "templateId": "auto"
+  "startupCommands": ["cd /home/user/glnt-clone && npm install; npm run dev -- --port 3000"],
+  "templateId": "any"
 }
